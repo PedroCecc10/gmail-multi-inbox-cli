@@ -1,0 +1,3 @@
+#!/bin/sh
+# Runs the CLI with the python3 on PATH (standard library only, no install step).
+exec python3 "$(dirname "$0")/mailcli.py" "$@"

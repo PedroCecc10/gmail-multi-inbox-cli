@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+# OAuth client files and tokens belong in ~/.config/gmail-multi-inbox, never here.
+client*.json
+tokens/
+*.tmp
